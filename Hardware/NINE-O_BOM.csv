@@ -1,4 +1,4 @@
-﻿No.,Item,Qty,Specification,Supplier,Product link,Unit price (INR),Line total (INR),Notes
+No.,Item,Qty,Specification,Supplier,Product link,Unit price (INR),Line total (INR),Notes
 1,ESP32-S3-DevKitC-1,1,ESP32-S3-DevKitC-1 development board,Robu India,https://robu.in/product/weact-studio-esp32-s3-devkitc-1-development-board/,1099,1099,Main controller; USB-C provides power/programming.
 2,Waveshare 2.4inch LCD Module,1,"2.4-inch 240×320 ILI9341 SPI TFT, SKU 18366",Robu India,https://robu.in/product/waveshare-240x320-general-2-4inch-lcd-display-module/,1109,1109,External display; PH2.0 8-pin cable included.
 3,Rotary Encoder EC11,2,EC11 rotary encoder with push switch,Sunrom,https://www.sunrom.com/p/rotary-encoder-ec11-flat-d-shaft-20mm,56.35,112.7,Two required; one for navigation and one for adjustment.
@@ -10,3 +10,4 @@
 9,JLCPCB shipping,1,UPS Worldwide Express shipping for the 5-board PCB order,JLCPCB,https://cart.jlcpcb.com/quote,947.42768,947.42768,Shipping shown in the JLCPCB quote: $9.86.
 10,M2 × 6mm female-to-female brass standoff,4,"M2 × 6 mm, female-to-female hex threaded standoff, brass with nickel plating",OnlyScrews,https://onlyscrews.in/products/m2-x-6mm-female-to-female-brass-with-nickel-plating-hex-threaded-standoff-spacer,4,16,Four required to raise the LCD above the PCB.
 11,M2 × 4mm Phillips round-head screw,8,"M2 × 4 mm Phillips round-head screw, 0.4 mm pitch",OnlyScrews,https://onlyscrews.in/products/m2-x-4mm-phillips-round-head-laptop-screw,3.8,30.4,"Eight required; four standoffs, two screws per standoff."
+,Total,,,,,,"4112.95 (exact: 4112.947971)",Sum of all line totals (INR).
