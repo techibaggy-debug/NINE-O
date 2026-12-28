@@ -73,7 +73,13 @@ The inspiration for this basic silkscreen art came from my ratsnest because it l
 
 The routing took longer than I expected. After all, working on an Android device to make a custom PCB isn't exactly easy...
 
-I couldn't get the 3D view in EasyEDA Pro to work. It seems like its 3D viewer doesn't work on Android, so I don't have 3D screenshots to upload here. However, I've included the STEP file in the Hardware folder.
+
+here are some 3d renders of the project, can't get the 3d view of easyeda to work so hard to use other 3d obj viewing services: 
+
+<img width="1200" height="959" alt="1000104010" src="https://github.com/user-attachments/assets/90715beb-bbdd-41eb-824e-28b22f4c6a0e" />
+<img width="1220" height="1157" alt="1000104009" src="https://github.com/user-attachments/assets/ebd7aef3-1cf8-4caf-85fa-0ad0c64dcfde" />
+<img width="1220" height="1112" alt="1000104008" src="https://github.com/user-attachments/assets/427b7e85-90f9-4b0c-802e-6894adcbf26f" />
+
 
 ---
 
